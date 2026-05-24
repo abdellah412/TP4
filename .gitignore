@@ -1,0 +1,51 @@
+# .gitignore for an Angular project (Angular 20+)
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Compiled output
+/dist/
+/out-tsc/
+
+# Production build cache
+/.angular/cache/
+
+# Temporary folders
+/tmp/
+
+# Dependencies
+/node_modules/
+
+# IDEs and editors
+/.idea/
+/.vscode/
+.project
+.classpath
+.c9/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build reports and coverage
+/coverage/
+report/ 
+
+# Environment files (if you keep secrets in .env local files)
+.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Sass cache
+.sass-cache/
+
+# Angular specific
+/.angular/
+
+# Optional: local Angular CLI config
+/.angular-cli.json.local
+
+# Mac, Linux, Windows temp files
+*.log
